@@ -1,0 +1,10 @@
+.idea/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pcap
+*.pcapng
+!suspicious_traffic.pcap
+*.pdf
+.env
